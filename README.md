@@ -7,6 +7,7 @@ Final project for the Probability for AI course (December 2026).
 - Writeup (2 pages): [paper/var-backtest-writeup.pdf](paper/var-backtest-writeup.pdf)
 - Interactive slides: https://sites.google.com/view/nifty-50-99-var-interactive-sl/full-page-embed
 - Notebook: [notebooks/var_backtest_nifty50.ipynb](notebooks/var_backtest_nifty50.ipynb)
+- Full paper (longer version): [paper/var-backtest-full-paper.pdf](paper/var-backtest-full-paper.pdf)
 
 ## Question
 
